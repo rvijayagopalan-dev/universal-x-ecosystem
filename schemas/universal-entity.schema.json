@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://universal-x.org/schemas/universal-entity-1.0.schema.json",
+  "title": "Universal-X Federated Entity",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "name",
+    "version",
+    "owner",
+    "authorityRef",
+    "lifecycleState",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9.-]*:[A-Za-z0-9._:-]+$"
+    },
+    "type": {
+      "enum": [
+        "ecosystem",
+        "domain",
+        "operatingSystem",
+        "factory",
+        "platform",
+        "network",
+        "product",
+        "service",
+        "capability",
+        "asset",
+        "agent",
+        "ontology",
+        "worldModel",
+        "contract",
+        "policy",
+        "evidence",
+        "outcome"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definition": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\\\.[0-9]+\\\\.[0-9]+$"
+    },
+    "owner": {
+      "type": "object",
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "contact": {
+          "type": "string",
+          "format": "uri-reference"
+        }
+      },
+      "additionalProperties": false
+    },
+    "authorityRef": {
+      "type": "string",
+      "format": "uri"
+    },
+    "sourceVersion": {
+      "type": "string"
+    },
+    "retrievedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "validUntil": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lifecycleState": {
+      "enum": [
+        "proposed",
+        "specified",
+        "prototype",
+        "validated",
+        "active",
+        "degraded",
+        "suspended",
+        "deprecated",
+        "retired"
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "domains": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "geographies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "jurisdictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source",
+        "observedAt"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "format": "uri-reference"
+        },
+        "observedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "contentHash": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "classification": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

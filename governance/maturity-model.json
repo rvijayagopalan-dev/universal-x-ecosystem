@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "levels": [
+    {
+      "level": "M0",
+      "name": "Proposed",
+      "criteria": [
+        "Purpose, sponsor and problem identified",
+        "Scope and stakeholders identified"
+      ],
+      "evidence": [
+        "Concept brief",
+        "Accountable owner"
+      ]
+    },
+    {
+      "level": "M1",
+      "name": "Specified",
+      "criteria": [
+        "Architecture and contracts documented",
+        "Risks, dependencies and measures defined"
+      ],
+      "evidence": [
+        "Approved specification",
+        "Risk assessment",
+        "Schemas"
+      ]
+    },
+    {
+      "level": "M2",
+      "name": "Prototype",
+      "criteria": [
+        "Reproducible prototype demonstrates critical paths",
+        "Known limitations documented"
+      ],
+      "evidence": [
+        "Runnable demo",
+        "Test results"
+      ]
+    },
+    {
+      "level": "M3",
+      "name": "Validated",
+      "criteria": [
+        "Independent functional and semantic validation",
+        "Security/privacy review and interoperability tests pass"
+      ],
+      "evidence": [
+        "Independent evaluation",
+        "Conformance report",
+        "Risk acceptance"
+      ]
+    },
+    {
+      "level": "M4",
+      "name": "Operational",
+      "criteria": [
+        "Supported production service with SLOs",
+        "Monitoring, incident, backup and recovery controls"
+      ],
+      "evidence": [
+        "Operational telemetry",
+        "SLO reports",
+        "Runbooks"
+      ]
+    },
+    {
+      "level": "M5",
+      "name": "Adaptive",
+      "criteria": [
+        "Governed feedback and continuous improvement",
+        "Drift, dependency and impact monitoring; rollback tested"
+      ],
+      "evidence": [
+        "Longitudinal outcomes",
+        "Drift reports",
+        "Rollback exercise"
+      ]
+    }
+  ],
+  "dimensions": [
+    "semanticIntegrity",
+    "contractQuality",
+    "interoperability",
+    "governanceAndRights",
+    "securityAndPrivacy",
+    "provenanceAndEvidence",
+    "reliabilityAndOperations",
+    "resilienceAndRecovery",
+    "valueAndImpact"
+  ],
+  "scoring": {
+    "scale": "0-5 per dimension",
+    "aggregation": "Report each dimension; cap overall level at the lowest critical dimension. Never average away critical failure.",
+    "evidenceRequired": true,
+    "assessorRequired": true
+  },
+  "profiles": [
+    "catalog-entry",
+    "federation-participant",
+    "contract-provider",
+    "agent-enabled-participant",
+    "high-assurance-ecosystem"
+  ],
+  "rules": [
+    "A demo cannot claim operational maturity.",
+    "Self-assessment must be labeled.",
+    "Maturity is scoped and time-bound.",
+    "Critical security, rights or provenance failure blocks conformance."
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "version": "1.0.0",
+  "status": "proposed-curated-taxonomy",
+  "constructTypes": [
+    "ecosystem",
+    "domain",
+    "operatingSystem",
+    "factory",
+    "platform",
+    "network",
+    "product",
+    "service",
+    "capability",
+    "asset",
+    "agent",
+    "ontology",
+    "worldModel",
+    "contract"
+  ],
+  "superDomains": [
+    {
+      "id": "SD1",
+      "name": "Human existence and flourishing",
+      "needs": [
+        [
+          "U01",
+          "Life and Survival"
+        ],
+        [
+          "U02",
+          "Physical and Mental Health"
+        ],
+        [
+          "U03",
+          "Safety and Protection"
+        ],
+        [
+          "U04",
+          "Human Dignity and Rights"
+        ],
+        [
+          "U05",
+          "Education and Intelligence"
+        ],
+        [
+          "U06",
+          "Purpose and Fulfillment"
+        ]
+      ]
+    },
+    {
+      "id": "SD2",
+      "name": "Social and civilizational flourishing",
+      "needs": [
+        [
+          "U07",
+          "Family and Relationships"
+        ],
+        [
+          "U08",
+          "Community and Belonging"
+        ],
+        [
+          "U09",
+          "Justice and Governance"
+        ],
+        [
+          "U10",
+          "Economic Security and Prosperity"
+        ],
+        [
+          "U11",
+          "Knowledge and Information"
+        ],
+        [
+          "U12",
+          "Culture, Creativity and Heritage"
+        ]
+      ]
+    },
+    {
+      "id": "SD3",
+      "name": "Planetary and ecological flourishing",
+      "needs": [
+        [
+          "U13",
+          "Climate Stability"
+        ],
+        [
+          "U14",
+          "Biodiversity and Ecosystem Integrity"
+        ],
+        [
+          "U15",
+          "Water and Ocean Security"
+        ],
+        [
+          "U16",
+          "Food and Nutritional Security"
+        ],
+        [
+          "U17",
+          "Energy and Material Security"
+        ],
+        [
+          "U18",
+          "Environmental Health and Circularity"
+        ]
+      ]
+    },
+    {
+      "id": "SD4",
+      "name": "Technological and intelligent flourishing",
+      "needs": [
+        [
+          "U19",
+          "Digital Access and Connectivity"
+        ],
+        [
+          "U20",
+          "Artificial and Collective Intelligence"
+        ],
+        [
+          "U21",
+          "Scientific Discovery and Innovation"
+        ],
+        [
+          "U22",
+          "Automation and Productive Capacity"
+        ],
+        [
+          "U23",
+          "Digital Trust and Security"
+        ],
+        [
+          "U24",
+          "Human-Machine Coexistence"
+        ]
+      ]
+    },
+    {
+      "id": "SD5",
+      "name": "Intergenerational and cosmic flourishing",
+      "needs": [
+        [
+          "U25",
+          "Future Generations and Continuity"
+        ],
+        [
+          "U26",
+          "Disaster and Existential Risk Resilience"
+        ],
+        [
+          "U27",
+          "Civilizational Resilience"
+        ],
+        [
+          "U28",
+          "Space Exploration and Habitation"
+        ],
+        [
+          "U29",
+          "Universal Access and Opportunity"
+        ],
+        [
+          "U30",
+          "Consciousness, Ethics and Meaning"
+        ]
+      ]
+    }
+  ],
+  "worldModelDomains": [
+    "Planetary Intelligence",
+    "Biological Intelligence",
+    "Physical and Chemical Intelligence",
+    "Built Environment and Infrastructure",
+    "Human and Social Intelligence",
+    "Economic and Resource Intelligence",
+    "Civilization and Governance",
+    "Physical and Embodied Intelligence",
+    "Technological Civilization",
+    "Space and Beyond-Earth Intelligence",
+    "Scientific Discovery",
+    "Future Civilization and Intelligence"
+  ],
+  "factoryArchetypes": [
+    "Enterprise Intelligence",
+    "Enterprise Strategy",
+    "Research and Innovation",
+    "Enterprise Architecture",
+    "Enterprise Product",
+    "Process and Operations",
+    "Enterprise Engineering",
+    "Enterprise Data",
+    "Enterprise AI and Agent",
+    "Enterprise Integration",
+    "Enterprise Platform",
+    "Security and Trust",
+    "Governance and Compliance",
+    "Quality and Assurance",
+    "Value and Transformation"
+  ],
+  "crossCuttingCapabilities": [
+    "Causal Intelligence",
+    "Temporal Intelligence",
+    "Spatial Intelligence",
+    "Multimodal Perception",
+    "Ontology and Knowledge Graph",
+    "World State Management",
+    "World Simulation",
+    "Agent-Based Modeling",
+    "Human Behavior Modeling",
+    "Socioeconomic Simulation",
+    "Physics Simulation",
+    "Biological Simulation",
+    "Digital Twin Integration",
+    "Synthetic Data",
+    "Scenario Generation",
+    "Decision Intelligence",
+    "Uncertainty Intelligence",
+    "Model Evaluation",
+    "Sim-to-Real Validation",
+    "World Model Governance"
+  ],
+  "authorityNote": "The 30 needs and 12 world-model domains reuse the existing UMF taxonomy/catalog. Factory archetypes align to existing EMF/UMF catalogs. This file is a navigable taxonomy projection, not a second authoritative registry."
+}

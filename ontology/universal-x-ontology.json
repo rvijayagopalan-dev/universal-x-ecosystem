@@ -1,0 +1,218 @@
+{
+  "@context": {
+    "ux": "https://universal-x.org/ontology/1.0#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "ontologyId": "ux:UniversalXOntology",
+  "version": "1.0.0",
+  "status": "proposed-reference-ontology",
+  "classes": [
+    {
+      "id": "ux:Need",
+      "label": "Need",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Domain",
+      "label": "Domain",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Outcome",
+      "label": "Outcome",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Ecosystem",
+      "label": "Ecosystem",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Actor",
+      "label": "Actor",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Organization",
+      "label": "Organization",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Capability",
+      "label": "Capability",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Factory",
+      "label": "Factory",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:OperatingSystem",
+      "label": "OperatingSystem",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Platform",
+      "label": "Platform",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Network",
+      "label": "Network",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Product",
+      "label": "Product",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Service",
+      "label": "Service",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Asset",
+      "label": "Asset",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Agent",
+      "label": "Agent",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Ontology",
+      "label": "Ontology",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:WorldModel",
+      "label": "WorldModel",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Contract",
+      "label": "Contract",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Policy",
+      "label": "Policy",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Control",
+      "label": "Control",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Decision",
+      "label": "Decision",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Approval",
+      "label": "Approval",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Evidence",
+      "label": "Evidence",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Assessment",
+      "label": "Assessment",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:ValueMetric",
+      "label": "ValueMetric",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Dependency",
+      "label": "Dependency",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:Mapping",
+      "label": "Mapping",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:LifecycleEvent",
+      "label": "LifecycleEvent",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    },
+    {
+      "id": "ux:ResearchItem",
+      "label": "ResearchItem",
+      "definition": "A versioned cross-ecosystem concept; domain extensions retain their own authority."
+    }
+  ],
+  "predicates": [
+    "hasNeed",
+    "hasOutcome",
+    "belongsToDomain",
+    "participatesIn",
+    "ownedBy",
+    "governedBy",
+    "realizesCapability",
+    "requiresCapability",
+    "supportsOutcome",
+    "dependsOn",
+    "composes",
+    "integratesWith",
+    "consumes",
+    "produces",
+    "exposesContract",
+    "conformsTo",
+    "derivedFrom",
+    "mappedTo",
+    "supersedes",
+    "measuredBy",
+    "supportedByEvidence",
+    "authorizes",
+    "deployedOn",
+    "memberOf",
+    "hasLifecycleEvent"
+  ],
+  "mappingTypes": [
+    "exact",
+    "close",
+    "broadMatch",
+    "narrowMatch",
+    "related",
+    "partial",
+    "contextual",
+    "notEquivalent"
+  ],
+  "lifecycleStates": [
+    "proposed",
+    "specified",
+    "prototype",
+    "validated",
+    "active",
+    "degraded",
+    "suspended",
+    "deprecated",
+    "retired"
+  ],
+  "requiredEnvelope": [
+    "id",
+    "type",
+    "name",
+    "definition",
+    "version",
+    "owner",
+    "authorityRef",
+    "lifecycleState",
+    "scope",
+    "provenance",
+    "classification"
+  ],
+  "extensionPolicy": "Domain namespaces may extend core terms but must not redefine them; publish mappings and migration notes."
+}

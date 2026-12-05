@@ -1,0 +1,113 @@
+{
+  "version": "1.0.0",
+  "status": "illustrative-mapping-starter",
+  "rules": [
+    "Capability IDs are independent from realization.",
+    "Mappings are many-to-many.",
+    "Shared labels do not prove equivalence.",
+    "UMF/EMF remain authoritative for factory definitions and lifecycle."
+  ],
+  "mappings": [
+    {
+      "id": "map.research",
+      "needIds": [
+        "U21",
+        "U11"
+      ],
+      "outcome": "Validated new knowledge and reproducible discovery",
+      "capabilityIds": [
+        "research.question-formulation",
+        "research.literature-synthesis",
+        "research.experiment-design",
+        "research.evidence-evaluation"
+      ],
+      "realizationRefs": [
+        {
+          "entityId": "factory.research",
+          "authorityRef": "https://github.com/rvijayagopalan-dev/enterprise-meta-factory"
+        }
+      ],
+      "mappingType": "contextual",
+      "rationale": "Uses existing Research and Innovation factory archetype; does not create a duplicate factory."
+    },
+    {
+      "id": "map.ai-trust",
+      "needIds": [
+        "U20",
+        "U23",
+        "U04"
+      ],
+      "outcome": "Safe, accountable AI-enabled services",
+      "capabilityIds": [
+        "ai.model-evaluation",
+        "agent.identity-delegation",
+        "ai.policy-enforcement",
+        "ai.provenance-audit"
+      ],
+      "realizationRefs": [
+        {
+          "entityId": "factory.ai-agent",
+          "authorityRef": "https://github.com/rvijayagopalan-dev/enterprise-meta-factory"
+        },
+        {
+          "entityId": "factory.security-trust",
+          "authorityRef": "https://github.com/rvijayagopalan-dev/enterprise-meta-factory"
+        }
+      ],
+      "mappingType": "contextual",
+      "rationale": "AI and security archetypes jointly contribute to the outcome."
+    },
+    {
+      "id": "map.planetary",
+      "needIds": [
+        "U13",
+        "U14",
+        "U15",
+        "U17",
+        "U18"
+      ],
+      "outcome": "Resilient planetary and ecological systems",
+      "capabilityIds": [
+        "world-model.state-estimation",
+        "scenario.simulation",
+        "geospatial-intelligence",
+        "impact-measurement"
+      ],
+      "realizationRefs": [
+        {
+          "entityId": "umf.world-models",
+          "authorityRef": "https://github.com/rvijayagopalan-dev/universal-meta-factory"
+        }
+      ],
+      "mappingType": "contextual",
+      "rationale": "References UMF world-model portfolio; actual domain factories remain independently registered."
+    },
+    {
+      "id": "map.platform",
+      "needIds": [
+        "U19",
+        "U22",
+        "U23"
+      ],
+      "outcome": "Secure and scalable digital capabilities",
+      "capabilityIds": [
+        "platform.infrastructure-foundation",
+        "integration.api-event-contracts",
+        "observability.telemetry",
+        "security.zero-trust"
+      ],
+      "realizationRefs": [
+        {
+          "entityId": "factory.platform",
+          "authorityRef": "https://github.com/rvijayagopalan-dev/enterprise-meta-factory"
+        },
+        {
+          "entityId": "factory.integration",
+          "authorityRef": "https://github.com/rvijayagopalan-dev/enterprise-meta-factory"
+        }
+      ],
+      "mappingType": "contextual",
+      "rationale": "Platform and integration archetypes provide shared enabling capabilities."
+    }
+  ]
+}

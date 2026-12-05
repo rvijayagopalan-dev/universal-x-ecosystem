@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://universal-x.org/schemas/capability-mapping-1.0.schema.json",
+  "title": "Universal-X Capability Mapping",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "capabilityId",
+    "realizationRefs",
+    "mappingType",
+    "rationale",
+    "source",
+    "reviewedAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "capabilityId": {
+      "type": "string"
+    },
+    "realizationRefs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "entityId",
+          "authorityRef"
+        ],
+        "properties": {
+          "entityId": {
+            "type": "string"
+          },
+          "authorityRef": {
+            "type": "string",
+            "format": "uri"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "mappingType": {
+      "enum": [
+        "exact",
+        "close",
+        "broadMatch",
+        "narrowMatch",
+        "related",
+        "partial",
+        "contextual",
+        "notEquivalent"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 10
+    },
+    "source": {
+      "type": "string",
+      "format": "uri-reference"
+    },
+    "reviewedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "validFrom": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "validTo": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewer": {
+      "type": "string"
+    }
+  }
+}

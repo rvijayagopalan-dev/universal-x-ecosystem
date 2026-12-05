@@ -1,0 +1,94 @@
+{
+  "graphVersion": "1.0.0",
+  "semantics": "Illustrative reference dependencies, not production topology. Edge from is dependent and to is prerequisite.",
+  "nodes": [
+    {
+      "id": "ux.needs",
+      "type": "taxonomy",
+      "label": "UMF universal needs",
+      "authorityRef": "https://github.com/rvijayagopalan-dev/universal-meta-factory/blob/main/docs/universal-needs-taxonomy.md"
+    },
+    {
+      "id": "ux.ontology",
+      "type": "ontology",
+      "label": "Universal-X ontology",
+      "authorityRef": "https://github.com/rvijayagopalan-dev/universal-x-ecosystem/blob/main/ontology/universal-x-ontology.json"
+    },
+    {
+      "id": "umf.factory-registry",
+      "type": "registry",
+      "label": "UMF factory registry",
+      "authorityRef": "https://github.com/rvijayagopalan-dev/universal-meta-factory"
+    },
+    {
+      "id": "emf.factory-contracts",
+      "type": "contracts",
+      "label": "EMF factory schemas",
+      "authorityRef": "https://github.com/rvijayagopalan-dev/enterprise-meta-factory/tree/main/schemas"
+    },
+    {
+      "id": "ux.federation",
+      "type": "federation",
+      "label": "Universal-X federation",
+      "authorityRef": "https://github.com/rvijayagopalan-dev/universal-x-ecosystem"
+    },
+    {
+      "id": "ux.explorer",
+      "type": "application",
+      "label": "Universal-X explorer",
+      "authorityRef": "https://github.com/rvijayagopalan-dev/universal-x-ecosystem/blob/main/index.html"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "ux.federation",
+      "to": "ux.ontology",
+      "dependencyType": "semantic",
+      "criticality": "critical",
+      "status": "proposed",
+      "hard": true,
+      "failureMode": "Do not publish unvalidated mappings."
+    },
+    {
+      "id": "e2",
+      "from": "ux.federation",
+      "to": "ux.needs",
+      "dependencyType": "semantic",
+      "criticality": "high",
+      "status": "proposed",
+      "hard": false,
+      "failureMode": "Mark upstream snapshot stale."
+    },
+    {
+      "id": "e3",
+      "from": "ux.federation",
+      "to": "umf.factory-registry",
+      "dependencyType": "capability",
+      "criticality": "critical",
+      "status": "proposed",
+      "hard": true,
+      "failureMode": "Keep last-known source version and mark stale."
+    },
+    {
+      "id": "e4",
+      "from": "ux.federation",
+      "to": "emf.factory-contracts",
+      "dependencyType": "semantic",
+      "criticality": "high",
+      "status": "proposed",
+      "hard": false,
+      "failureMode": "Reject incompatible contract versions."
+    },
+    {
+      "id": "e5",
+      "from": "ux.explorer",
+      "to": "ux.federation",
+      "dependencyType": "runtime",
+      "criticality": "medium",
+      "status": "proposed",
+      "hard": false,
+      "failureMode": "Render read-only cached view with freshness label."
+    }
+  ]
+}
