@@ -7,6 +7,10 @@
 
 ## Explore
 
+- **[YC-style product story](demo/index.html)** — problem, solution, use case and interactive product walkthrough.
+- **[Investor walkthrough](demo/pitch.html)** — suggested five-minute demo narrative.
+- **[Ecosystem Intelligence & Federation Console](demo/console.html)** — browser-based interactive prototype.
+
 - **[Open the Universal-X interactive ecosystem explorer — V1.0](index.html)** — architecture layers, searchable taxonomy and category filters.
 - [Explore the previous Universal-X HTML visualization](explorations/universal-x-explorer-previous.html) — preserved pre-V1.0 version for comparison.
 - [Universal-X Reference Architecture](docs/architecture/universal-x-reference-architecture.md)
