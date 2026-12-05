@@ -7,6 +7,9 @@
 
 ## Explore
 
+- **[Universal-X research paper](docs/research/paper/index.html)** — preprint overview, LaTeX source, and BibTeX references.
+- [LaTeX paper source](docs/research/paper/universal-x-arxiv-v1.tex) · [Bibliography](docs/research/paper/universal-x-references.bib)
+
 - **[YC-style product story](demo/index.html)** — problem, solution, use case and interactive product walkthrough.
 - **[Investor walkthrough](demo/pitch.html)** — suggested five-minute demo narrative.
 - **[Ecosystem Intelligence & Federation Console](demo/console.html)** — browser-based interactive prototype.
