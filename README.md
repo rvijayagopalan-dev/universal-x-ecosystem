@@ -7,7 +7,8 @@
 
 ## Explore
 
-- **[Open the Universal-X interactive ecosystem explorer](index.html)** — architecture layers, searchable taxonomy and category filters.
+- **[Open the Universal-X interactive ecosystem explorer — V1.0](index.html)** — architecture layers, searchable taxonomy and category filters.
+- [Explore the previous Universal-X HTML visualization](explorations/universal-x-explorer-previous.html) — preserved pre-V1.0 version for comparison.
 - [Universal-X Reference Architecture](docs/architecture/universal-x-reference-architecture.md)
 - [Universal-X Research Agenda](docs/research/universal-x-research-agenda.md)
 - [Canonical Meta-Model Specification](specs/universal-x-meta-model.md)
